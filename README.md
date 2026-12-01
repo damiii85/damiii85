@@ -1,7 +1,8 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111C3A,55:2355AA,100:7EA7FF&amp;height=130&amp;section=header" alt="네이비와 블루 물결 배너" />
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&amp;weight=600&amp;size=27&amp;duration=2800&amp;pause=1100&amp;color=4D83EE&amp;center=true&amp;vCenter=true&amp;width=430&amp;lines=Hi%2C+I%27m+Yedam%21;Service+Planning+%26+Web+Development" alt="Hi, I'm Yedam! Service Planning &amp; Web Development" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:B74673,55:E77FA7,100:F8BED4&amp;height=130&amp;section=header" alt="로즈 핑크 물결 배너" />
+  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&amp;weight=600&amp;size=27&amp;duration=2800&amp;pause=1100&amp;color=C34F80&amp;center=true&amp;vCenter=true&amp;width=430&amp;lines=Hi%2C+I%27m+Yedam%21;Service+Planning+%26+Web+Development" alt="Hi, I'm Yedam! Service Planning &amp; Web Development" />
   <p>사용자의 고민을 정리하고, 의사결정에 필요한 화면과 정보를 설계합니다.</p>
+  <img src="https://img.shields.io/badge/Python-A94369?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
 </div>
 
 <details>
@@ -22,10 +23,9 @@
 
 ### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-244C86?style=flat-square&logo=python&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-244C86?style=flat-square&logo=django&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-244C86?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-244C86?style=flat-square&logo=react&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A94369?style=flat-square&logo=django&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-A94369?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-A94369?style=flat-square&logo=react&logoColor=white)
 
 </details>
 
@@ -36,5 +36,5 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiii85/damiii85/output/snake-dark.svg" />
     <img width="96%" src="https://raw.githubusercontent.com/damiii85/damiii85/output/snake.svg" alt="damiii85 GitHub 기여 내역 스네이크 애니메이션" />
   </picture>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111C3A,55:2355AA,100:7EA7FF&amp;height=80&amp;section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:B74673,55:E77FA7,100:F8BED4&amp;height=80&amp;section=footer" alt="" />
 </div>
