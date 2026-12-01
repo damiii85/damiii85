@@ -32,7 +32,6 @@
 <br />
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=damiii85&amp;bg_color=111C3A&amp;color=BBD0FF&amp;line=7EA7FF&amp;point=E0EBFF&amp;hide_border=true&amp;area=true&amp;custom_title=GitHub%20Activity" alt="damiii85 GitHub 활동 그래프" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiii85/damiii85/output/snake-dark.svg" />
     <img width="96%" src="https://raw.githubusercontent.com/damiii85/damiii85/output/snake.svg" alt="damiii85 GitHub 기여 내역 스네이크 애니메이션" />
