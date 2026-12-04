@@ -1,8 +1,19 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:B74673,55:E77FA7,100:F8BED4&amp;height=130&amp;section=header" alt="로즈 핑크 물결 배너" />
   <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&amp;weight=600&amp;size=27&amp;duration=2800&amp;pause=1100&amp;color=C34F80&amp;center=true&amp;vCenter=true&amp;width=430&amp;lines=Hi%2C+I%27m+Yedam" alt="Hi, I'm Yedam" />
-  <img src="https://img.shields.io/badge/Python-A94369?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
 </div>
+
+## About Me
+
+경영학과 비즈니스데이터분석을 공부하고, SSAFY 16기에서 Python으로 서비스를 만들고 있는 박예담입니다. **사용자가 어떤 결정을 내려야 하는지**에서 출발하는 서비스 기획에 관심이 있습니다. SPOT CHECK에서는 예비 창업자가 흩어진 상권 정보를 비교하고 다음 답사지를 고르는 과정을 설계했습니다.
+
+## Tech Stack
+
+| 구분 | 사용 기술 |
+| --- | --- |
+| 언어 | ![Python](https://img.shields.io/badge/Python-A94369?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-84620C?style=flat-square&logo=javascript&logoColor=white) |
+| 웹 개발 | ![Django](https://img.shields.io/badge/Django-17664C?style=flat-square&logo=django&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-327B64?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-28677C?style=flat-square&logo=react&logoColor=white) |
+| 개발 도구 | ![Git](https://img.shields.io/badge/Git-B94E36?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-44434C?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-7056AA?style=flat-square&logo=vite&logoColor=white) |
 
 ## 대표 프로젝트
 
@@ -26,9 +37,12 @@
 - **상권 분석** · ‘500m 이내’처럼 입력한 거리를 미터로 통일하고, 좌표 간 거리로 점포를 골라 집계합니다. [반경 처리 코드](https://github.com/damiii85/ssafy/blob/main/aiproject2/src/services/distance_scope.py)
 - **텍스트 전처리** · Django 댓글 분석 프로젝트에서 수집한 문장의 이모티콘과 특수문자를 정리하고, 길이 기준을 적용해 분석에 사용할 댓글을 선별합니다. [댓글 전처리 코드](https://github.com/damiii85/ssafy/blob/main/05-pjt/crawling/services/clean.py)
 
+## GitHub Stats
 
-
-<br />
+<p align="center">
+  <img height="155" alt="damiii85의 GitHub 활동 통계" src="https://github-stats-extended.vercel.app/api?username=damiii85&amp;show_icons=true&amp;hide_rank=true&amp;title_color=A94369&amp;icon_color=C34F80&amp;bg_color=FFFAFC&amp;text_color=573C49" />
+  <img height="155" alt="damiii85 공개 저장소의 사용 언어 비율" src="https://github-stats-extended.vercel.app/api/top-langs/?username=damiii85&amp;layout=compact&amp;title_color=A94369&amp;bg_color=FFFAFC&amp;text_color=573C49" />
+</p>
 
 <div align="center">
   <picture>
