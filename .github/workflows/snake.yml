@@ -6,7 +6,7 @@ on:
     paths:
       - '.github/workflows/snake.yml'
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 18 * * *'
   workflow_dispatch:
 
 jobs:
