@@ -22,8 +22,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiii85/damiii85/output/snake-dark.svg" />
-    <img width="96%" src="https://raw.githubusercontent.com/damiii85/damiii85/output/snake.svg" alt="damiii85 GitHub 기여 내역 스네이크 애니메이션" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiii85/damiii85/refs/heads/output/snake-dark.svg" />
+    <img width="96%" src="https://raw.githubusercontent.com/damiii85/damiii85/refs/heads/output/snake.svg" alt="damiii85 GitHub 기여 내역 스네이크 애니메이션" />
   </picture>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:B74673,55:E77FA7,100:F8BED4&amp;height=80&amp;section=footer" alt="" />
 </div>
